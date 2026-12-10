@@ -1,0 +1,12 @@
+{
+  "name": "local_board",
+  "list_urls": ["https://jobs.example.com/latest"],
+  "item_selector": "div.job-card",
+  "title_selector": "a.job-title",
+  "company_selector": "span.company",
+  "location_selector": "span.location",
+  "date_selector": "",
+  "country": "Uganda",
+  "delay_seconds": 3,
+  "enabled": false
+}

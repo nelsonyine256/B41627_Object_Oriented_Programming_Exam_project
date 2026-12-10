@@ -1,0 +1,567 @@
+{
+  "Python": {
+    "category": "Programming Languages",
+    "aliases": [
+      "python",
+      "python3"
+    ]
+  },
+  "R": {
+    "category": "Programming Languages",
+    "aliases": [
+      "r programming",
+      "r language",
+      "rstudio",
+      "r studio"
+    ],
+    "case_sensitive_aliases": [
+      "R"
+    ]
+  },
+  "Java": {
+    "category": "Programming Languages",
+    "aliases": [
+      "java"
+    ]
+  },
+  "JavaScript": {
+    "category": "Programming Languages",
+    "aliases": [
+      "javascript",
+      "js",
+      "ecmascript"
+    ]
+  },
+  "TypeScript": {
+    "category": "Programming Languages",
+    "aliases": [
+      "typescript"
+    ]
+  },
+  "C#": {
+    "category": "Programming Languages",
+    "aliases": [
+      "c#",
+      "csharp"
+    ]
+  },
+  "C++": {
+    "category": "Programming Languages",
+    "aliases": [
+      "c++"
+    ]
+  },
+  "PHP": {
+    "category": "Programming Languages",
+    "aliases": [
+      "php"
+    ]
+  },
+  "Go": {
+    "category": "Programming Languages",
+    "aliases": [
+      "golang"
+    ]
+  },
+  "Kotlin": {
+    "category": "Programming Languages",
+    "aliases": [
+      "kotlin"
+    ]
+  },
+  "Swift": {
+    "category": "Programming Languages",
+    "aliases": [],
+    "case_sensitive_aliases": [
+      "Swift"
+    ]
+  },
+  "Ruby": {
+    "category": "Programming Languages",
+    "aliases": [
+      "ruby",
+      "ruby on rails"
+    ]
+  },
+  "Scala": {
+    "category": "Programming Languages",
+    "aliases": [
+      "scala"
+    ]
+  },
+  "React": {
+    "category": "Web & Frameworks",
+    "aliases": [],
+    "case_sensitive_aliases": [
+      "React",
+      "ReactJS",
+      "React.js"
+    ]
+  },
+  "Angular": {
+    "category": "Web & Frameworks",
+    "aliases": [
+      "angular"
+    ]
+  },
+  "Vue": {
+    "category": "Web & Frameworks",
+    "aliases": [
+      "vue",
+      "vue.js",
+      "vuejs"
+    ]
+  },
+  "Node.js": {
+    "category": "Web & Frameworks",
+    "aliases": [
+      "node.js",
+      "nodejs",
+      "node js"
+    ]
+  },
+  "Django": {
+    "category": "Web & Frameworks",
+    "aliases": [
+      "django"
+    ]
+  },
+  "Flask": {
+    "category": "Web & Frameworks",
+    "aliases": [
+      "flask"
+    ]
+  },
+  "FastAPI": {
+    "category": "Web & Frameworks",
+    "aliases": [
+      "fastapi"
+    ]
+  },
+  "Spring Boot": {
+    "category": "Web & Frameworks",
+    "aliases": [
+      "spring boot",
+      "spring framework"
+    ]
+  },
+  ".NET": {
+    "category": "Web & Frameworks",
+    "aliases": [
+      ".net",
+      "dotnet"
+    ]
+  },
+  "Laravel": {
+    "category": "Web & Frameworks",
+    "aliases": [
+      "laravel"
+    ]
+  },
+  "REST APIs": {
+    "category": "Web & Frameworks",
+    "aliases": [
+      "rest api",
+      "rest apis",
+      "restful",
+      "restful apis",
+      "rest services"
+    ]
+  },
+  "HTML/CSS": {
+    "category": "Web & Frameworks",
+    "aliases": [
+      "html",
+      "css",
+      "html5",
+      "css3"
+    ]
+  },
+  "SQL": {
+    "category": "Databases",
+    "aliases": [
+      "sql",
+      "t-sql",
+      "tsql"
+    ]
+  },
+  "PostgreSQL": {
+    "category": "Databases",
+    "aliases": [
+      "postgresql",
+      "postgres"
+    ]
+  },
+  "MySQL": {
+    "category": "Databases",
+    "aliases": [
+      "mysql"
+    ]
+  },
+  "MongoDB": {
+    "category": "Databases",
+    "aliases": [
+      "mongodb",
+      "mongo"
+    ]
+  },
+  "SQLite": {
+    "category": "Databases",
+    "aliases": [
+      "sqlite"
+    ]
+  },
+  "Redis": {
+    "category": "Databases",
+    "aliases": [
+      "redis"
+    ]
+  },
+  "Oracle": {
+    "category": "Databases",
+    "aliases": [
+      "oracle database",
+      "oracle sql",
+      "pl/sql"
+    ]
+  },
+  "Pandas": {
+    "category": "Data & Machine Learning",
+    "aliases": [
+      "pandas"
+    ]
+  },
+  "NumPy": {
+    "category": "Data & Machine Learning",
+    "aliases": [
+      "numpy"
+    ]
+  },
+  "Machine Learning": {
+    "category": "Data & Machine Learning",
+    "aliases": [
+      "machine learning",
+      "ml models",
+      "predictive modelling",
+      "predictive modeling"
+    ]
+  },
+  "Deep Learning": {
+    "category": "Data & Machine Learning",
+    "aliases": [
+      "deep learning",
+      "neural networks",
+      "tensorflow",
+      "pytorch"
+    ]
+  },
+  "Statistics": {
+    "category": "Data & Machine Learning",
+    "aliases": [
+      "statistics",
+      "statistical",
+      "biostatistics",
+      "econometrics"
+    ]
+  },
+  "Data Visualisation": {
+    "category": "Data & Machine Learning",
+    "aliases": [
+      "data visualisation",
+      "data visualization",
+      "dashboards",
+      "dashboarding"
+    ]
+  },
+  "Spark": {
+    "category": "Data & Machine Learning",
+    "aliases": [
+      "apache spark",
+      "pyspark"
+    ],
+    "case_sensitive_aliases": [
+      "Spark"
+    ]
+  },
+  "Airflow": {
+    "category": "Data & Machine Learning",
+    "aliases": [
+      "airflow"
+    ]
+  },
+  "ETL": {
+    "category": "Data & Machine Learning",
+    "aliases": [
+      "etl",
+      "data pipelines",
+      "data pipeline"
+    ]
+  },
+  "NLP": {
+    "category": "Data & Machine Learning",
+    "aliases": [
+      "nlp",
+      "natural language processing"
+    ]
+  },
+  "Generative AI": {
+    "category": "Data & Machine Learning",
+    "aliases": [
+      "generative ai",
+      "genai",
+      "llm",
+      "llms",
+      "large language models"
+    ]
+  },
+  "Excel": {
+    "category": "Analytics Tools",
+    "aliases": [
+      "microsoft excel",
+      "ms excel",
+      "spreadsheets"
+    ],
+    "case_sensitive_aliases": [
+      "Excel"
+    ]
+  },
+  "Power BI": {
+    "category": "Analytics Tools",
+    "aliases": [
+      "power bi",
+      "powerbi"
+    ]
+  },
+  "Tableau": {
+    "category": "Analytics Tools",
+    "aliases": [
+      "tableau"
+    ]
+  },
+  "Stata": {
+    "category": "Analytics Tools",
+    "aliases": [
+      "stata"
+    ]
+  },
+  "SPSS": {
+    "category": "Analytics Tools",
+    "aliases": [
+      "spss"
+    ]
+  },
+  "KoboToolbox": {
+    "category": "Analytics Tools",
+    "aliases": [
+      "kobotoolbox",
+      "kobo toolbox",
+      "kobocollect",
+      "odk",
+      "commcare"
+    ]
+  },
+  "Google Analytics": {
+    "category": "Analytics Tools",
+    "aliases": [
+      "google analytics",
+      "ga4"
+    ]
+  },
+  "QGIS/GIS": {
+    "category": "Analytics Tools",
+    "aliases": [
+      "gis",
+      "qgis",
+      "arcgis"
+    ]
+  },
+  "AWS": {
+    "category": "Cloud & DevOps",
+    "aliases": [
+      "aws",
+      "amazon web services"
+    ]
+  },
+  "Azure": {
+    "category": "Cloud & DevOps",
+    "aliases": [
+      "azure"
+    ]
+  },
+  "Google Cloud": {
+    "category": "Cloud & DevOps",
+    "aliases": [
+      "gcp",
+      "google cloud"
+    ]
+  },
+  "Docker": {
+    "category": "Cloud & DevOps",
+    "aliases": [
+      "docker"
+    ]
+  },
+  "Kubernetes": {
+    "category": "Cloud & DevOps",
+    "aliases": [
+      "kubernetes",
+      "k8s"
+    ]
+  },
+  "Terraform": {
+    "category": "Cloud & DevOps",
+    "aliases": [
+      "terraform"
+    ]
+  },
+  "Linux": {
+    "category": "Cloud & DevOps",
+    "aliases": [
+      "linux"
+    ]
+  },
+  "CI/CD": {
+    "category": "Cloud & DevOps",
+    "aliases": [
+      "ci/cd",
+      "cicd",
+      "continuous integration",
+      "github actions",
+      "jenkins"
+    ]
+  },
+  "Git": {
+    "category": "Cloud & DevOps",
+    "aliases": [
+      "git",
+      "github",
+      "gitlab"
+    ]
+  },
+  "Figma": {
+    "category": "Design & Product",
+    "aliases": [
+      "figma"
+    ]
+  },
+  "UX Research": {
+    "category": "Design & Product",
+    "aliases": [
+      "ux research",
+      "user research",
+      "usability testing"
+    ]
+  },
+  "Agile/Scrum": {
+    "category": "Design & Product",
+    "aliases": [
+      "agile",
+      "scrum",
+      "kanban"
+    ]
+  },
+  "Project Management": {
+    "category": "Business & Programme Skills",
+    "aliases": [
+      "project management",
+      "pmp",
+      "prince2",
+      "project planning"
+    ]
+  },
+  "Monitoring & Evaluation": {
+    "category": "Business & Programme Skills",
+    "aliases": [
+      "monitoring and evaluation",
+      "monitoring & evaluation",
+      "m&e",
+      "monitoring, evaluation"
+    ]
+  },
+  "Grant Management": {
+    "category": "Business & Programme Skills",
+    "aliases": [
+      "grant management",
+      "grants management",
+      "grant writing",
+      "proposal writing",
+      "fundraising"
+    ]
+  },
+  "Budgeting": {
+    "category": "Business & Programme Skills",
+    "aliases": [
+      "budgeting",
+      "budget management",
+      "financial management"
+    ]
+  },
+  "Report Writing": {
+    "category": "Business & Programme Skills",
+    "aliases": [
+      "report writing",
+      "donor reporting"
+    ]
+  },
+  "Logistics & Procurement": {
+    "category": "Business & Programme Skills",
+    "aliases": [
+      "logistics",
+      "procurement",
+      "supply chain"
+    ]
+  },
+  "Stakeholder Engagement": {
+    "category": "Business & Programme Skills",
+    "aliases": [
+      "stakeholder engagement",
+      "stakeholder management"
+    ]
+  },
+  "Accounting": {
+    "category": "Business & Programme Skills",
+    "aliases": [
+      "accounting",
+      "ifrs",
+      "quickbooks",
+      "bookkeeping",
+      "auditing"
+    ]
+  },
+  "SEO/Digital Marketing": {
+    "category": "Business & Programme Skills",
+    "aliases": [
+      "seo",
+      "digital marketing",
+      "social media",
+      "content marketing"
+    ]
+  },
+  "Customer Service": {
+    "category": "Business & Programme Skills",
+    "aliases": [
+      "customer service",
+      "customer support",
+      "zendesk",
+      "crm",
+      "salesforce"
+    ]
+  },
+  "Leadership": {
+    "category": "Business & Programme Skills",
+    "aliases": [
+      "leadership",
+      "team leadership",
+      "people management"
+    ]
+  },
+  "Research Methods": {
+    "category": "Business & Programme Skills",
+    "aliases": [
+      "research methods",
+      "survey design",
+      "qualitative",
+      "quantitative"
+    ]
+  }
+}
